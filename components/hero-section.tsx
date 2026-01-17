@@ -13,7 +13,7 @@ export function HeroSection() {
         <div className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 text-sm text-muted-foreground mb-8 transition-all hover:border-primary/30 hover:shadow-sm">
           <span className="relative flex h-2 w-2">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary/40 opacity-75" />
-            <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
+            <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" style={{backgroundColor: "green"}} />
           </span>
           Now accepting early access requests
         </div>
